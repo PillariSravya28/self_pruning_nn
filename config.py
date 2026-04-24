@@ -1,0 +1,9 @@
+BATCH_SIZE = 64
+EPOCHS = 10
+LR = 0.001
+
+LAMBDA_VALUES = [1e-5, 1e-4, 1e-3]
+
+THRESHOLD = 1e-2
+
+DEVICE = "cuda"
